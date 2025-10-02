@@ -1,0 +1,344 @@
+{
+  "research_framework": {
+    "title": "2023年软科排名高等教育竞争力影响因素研究框架",
+    "version": "1.0",
+    "created_date": "2025-10-02",
+    "total_hypotheses": 4,
+    "sub_hypotheses": 8,
+    "data_source": "2023年软科中国大学排名",
+    "sample_size": 588
+  },
+  "main_hypotheses": {
+    "H1": {
+      "title": "高校竞争力核心驱动因素假设",
+      "type": "causal_relationship",
+      "priority": "high",
+      "theoretical_foundation": ["人力资本理论", "教育生产函数理论", "知识生产模式理论"],
+      "sub_hypotheses": {
+        "H1.1": {
+          "title": "师资力量主导假设",
+          "statement": "师资力量是决定高校综合排名的最关键因素，其影响力超过其他所有单一维度指标",
+          "variables": {
+            "dependent": "排名",
+            "independent": "师资力量",
+            "control": ["学校规模", "建校历史", "地理位置", "学校类型"],
+            "mediating": ["教学质量", "科研产出"],
+            "moderating": ["办学层次", "资源投入"]
+          },
+          "expected_effect": {
+            "direction": "negative",
+            "magnitude": "large",
+            "correlation_range": [-0.95, -0.85],
+            "significance_level": 0.01
+          },
+          "null_hypothesis": "师资力量与高校排名之间不存在显著的因果关系",
+          "alternative_hypothesis": "师资力量是高校排名的主要决定因素",
+          "validation_methods": [
+            "多元线性回归",
+            "工具变量法",
+            "非线性回归",
+            "Bootstrap检验"
+          ]
+        },
+        "H1.2": {
+          "title": "科研能力协同假设",
+          "statement": "科学研究、重大项目和高端人才三个维度形成协同效应，共同驱动高校在学科水平上的表现",
+          "variables": {
+            "dependent": "学科水平",
+            "independent": ["科学研究", "重大项目", "高端人才"],
+            "interaction": ["科学研究×重大项目", "科学研究×高端人才", "重大项目×高端人才"],
+            "control": ["办学资源", "师资力量"]
+          },
+          "expected_effect": {
+            "direction": "positive",
+            "magnitude": "large",
+            "r_squared_threshold": 0.80,
+            "interaction_significance": 0.05
+          },
+          "validation_methods": [
+            "结构方程模型",
+            "交互效应分析",
+            "路径分析",
+            "多组比较"
+          ]
+        }
+      }
+    },
+    "H2": {
+      "title": "地区教育资源分配机制假设",
+      "type": "spatial_distribution",
+      "priority": "high",
+      "theoretical_foundation": ["空间经济学理论", "集聚经济理论", "教育地理学"],
+      "sub_hypotheses": {
+        "H2.1": {
+          "title": "地理集聚效应假设",
+          "statement": "高等教育资源在地理空间上呈现显著的集聚效应，形成'教育高地'和'教育洼地'",
+          "variables": {
+            "dependent": "高校综合得分",
+            "independent": ["地理位置", "地区经济水平", "教育政策支持"],
+            "spatial": ["经纬度坐标", "行政区划", "经济距离"],
+            "control": ["人口密度", "GDP水平", "财政投入"]
+          },
+          "expected_effect": {
+            "spatial_autocorrelation": "positive",
+            "morans_i_threshold": 0.3,
+            "clustering_pattern": "high-high clusters in eastern regions"
+          },
+          "validation_methods": [
+            "Moran's I全局自相关",
+            "LISA局部自相关",
+            "地理加权回归",
+            "空间滞后模型"
+          ]
+        },
+        "H2.2": {
+          "title": "政策导向效应假设",
+          "statement": "国家重点建设政策（985/211/双一流）对高校发展产生显著的正向影响，且影响程度呈现层次性",
+          "variables": {
+            "dependent": "高校综合得分",
+            "treatment": ["985标签", "211标签", "双一流标签"],
+            "control": ["建校历史", "学校规模", "地区因素"],
+            "matching": ["地理位置", "建校时间", "学科设置"]
+          },
+          "expected_effect": {
+            "treatment_effect": "positive",
+            "hierarchy": "985 > 211 > 双一流 > 普通",
+            "effect_size_threshold": 0.5
+          },
+          "validation_methods": [
+            "倾向得分匹配",
+            "多层线性模型",
+            "断点回归",
+            "双重差分"
+          ]
+        }
+      }
+    },
+    "H3": {
+      "title": "高校发展路径分化假设",
+      "type": "clustering_pattern",
+      "priority": "medium",
+      "theoretical_foundation": ["比较优势理论", "专业化分工理论", "高等教育多样性理论"],
+      "sub_hypotheses": {
+        "H3.1": {
+          "title": "类型优势分化假设",
+          "statement": "不同类型高校在各评价维度上表现出明显的比较优势，形成差异化发展模式",
+          "variables": {
+            "dependent": "各维度得分",
+            "grouping": "学校类型",
+            "dimensions": ["人才培养", "科学研究", "服务社会", "国际竞争"],
+            "control": ["学校规模", "地理位置", "办学历史"]
+          },
+          "expected_effect": {
+            "type_differences": "significant",
+            "comparative_advantage": {
+              "理工类": ["科学研究", "重大项目"],
+              "综合类": ["人才培养", "学科水平"],
+              "师范类": ["服务社会", "人才培养"]
+            }
+          },
+          "validation_methods": [
+            "判别分析",
+            "多元方差分析",
+            "随机森林分类",
+            "主成分分析"
+          ]
+        },
+        "H3.2": {
+          "title": "竞争策略差异假设",
+          "statement": "不同排名层次的高校采用不同的竞争策略，形成'赶超型'、'稳定型'和'突破型'三种发展模式",
+          "variables": {
+            "dependent": "发展策略类型",
+            "clustering_features": ["专业化指数", "均衡发展指数", "突破性指数"],
+            "ranking_tiers": ["前50名", "51-200名", "201-400名", "400名以后"],
+            "strategy_indicators": ["资源配置模式", "指标改善重点", "发展速度"]
+          },
+          "expected_effect": {
+            "cluster_number": 3,
+            "silhouette_score_threshold": 0.4,
+            "strategy_mapping": {
+              "赶超型": "中等排名高校，单点突破",
+              "稳定型": "顶尖高校，全面发展",
+              "突破型": "后进高校，特色发展"
+            }
+          },
+          "validation_methods": [
+            "K-means聚类",
+            "层次聚类",
+            "混合高斯模型",
+            "轮廓系数分析"
+          ]
+        }
+      }
+    },
+    "H4": {
+      "title": "评价体系效应假设",
+      "type": "system_effect",
+      "priority": "medium",
+      "theoretical_foundation": ["信号理论", "激励相容理论", "教育评价导向理论"],
+      "sub_hypotheses": {
+        "H4.1": {
+          "title": "指标权重影响假设",
+          "statement": "软科排名指标体系的权重设计对高校发展方向产生引导作用，影响高校资源配置决策",
+          "variables": {
+            "dependent": "排名变化幅度",
+            "independent": "指标权重变化",
+            "sensitivity_measures": ["排名敏感性系数", "得分变异系数"],
+            "behavioral_indicators": ["资源配置偏好", "发展重点选择"]
+          },
+          "expected_effect": {
+            "sensitivity_threshold": 0.1,
+            "weight_response": "positive correlation",
+            "behavioral_alignment": "significant"
+          },
+          "validation_methods": [
+            "蒙特卡洛模拟",
+            "敏感性分析",
+            "权重扰动实验",
+            "相关性分析"
+          ]
+        },
+        "H4.2": {
+          "title": "马太效应强化假设",
+          "statement": "排名体系强化了高等教育领域的马太效应，导致强者愈强、弱者愈弱的现象",
+          "variables": {
+            "dependent": "不平等程度变化",
+            "independent": "初始排名位置",
+            "inequality_measures": ["基尼系数", "泰尔指数", "变异系数"],
+            "time_series": ["排名变化趋势", "差距扩大速度"]
+          },
+          "expected_effect": {
+            "gini_coefficient_threshold": 0.4,
+            "matthew_correlation": "positive",
+            "divergence_pattern": "accelerating"
+          },
+          "validation_methods": [
+            "基尼系数分析",
+            "洛伦兹曲线",
+            "分位数回归",
+            "时间序列分析"
+          ]
+        }
+      }
+    }
+  },
+  "validation_framework": {
+    "statistical_power": {
+      "alpha_level": 0.05,
+      "beta_level": 0.20,
+      "power": 0.80,
+      "effect_size_small": 0.2,
+      "effect_size_medium": 0.5,
+      "effect_size_large": 0.8
+    },
+    "quality_criteria": {
+      "reliability": {
+        "cronbach_alpha_threshold": 0.7,
+        "test_retest_correlation": 0.8,
+        "inter_rater_reliability": 0.85
+      },
+      "validity": {
+        "content_validity": "expert_review",
+        "construct_validity": "factor_analysis",
+        "criterion_validity": "correlation_with_external_measures"
+      },
+      "robustness": {
+        "cross_validation": "10_fold",
+        "bootstrap_iterations": 1000,
+        "sensitivity_analysis": "systematic",
+        "outlier_handling": "winsorization"
+      }
+    },
+    "model_selection": {
+      "information_criteria": ["AIC", "BIC", "HQIC"],
+      "goodness_of_fit": ["R_squared", "adjusted_R_squared", "RMSE"],
+      "model_comparison": ["likelihood_ratio_test", "F_test", "chi_square_test"],
+      "overfitting_prevention": ["regularization", "cross_validation", "early_stopping"]
+    }
+  },
+  "data_requirements": {
+    "primary_data": {
+      "source": "2023年软科中国大学排名",
+      "format": "CSV",
+      "observations": 588,
+      "variables": 18,
+      "completeness_threshold": 0.95
+    },
+    "supplementary_data": {
+      "geographic": ["经纬度坐标", "行政区划代码", "城市层级"],
+      "economic": ["地区GDP", "人均收入", "教育投入"],
+      "policy": ["政策实施时间", "资金投入额度", "政策覆盖范围"],
+      "historical": ["建校时间", "历史排名", "发展轨迹"]
+    },
+    "data_quality": {
+      "missing_data_handling": "multiple_imputation",
+      "outlier_detection": ["IQR", "Z_score", "isolation_forest"],
+      "normality_tests": ["shapiro_wilk", "kolmogorov_smirnov", "jarque_bera"],
+      "multicollinearity_check": ["VIF", "condition_index", "tolerance"]
+    }
+  },
+  "expected_outcomes": {
+    "academic_contributions": {
+      "journal_papers": ["高等教育研究", "教育研究", "Education Policy"],
+      "conference_presentations": ["中国高等教育学会年会", "亚太教育研究年会"],
+      "methodology_innovations": ["多元验证框架", "空间教育分析", "机器学习应用"]
+    },
+    "policy_implications": {
+      "resource_allocation": "区域教育资源配置优化建议",
+      "evaluation_system": "排名体系改进方案",
+      "development_strategy": "高校差异化发展路径指导"
+    },
+    "practical_applications": {
+      "university_management": "高校战略规划支持工具",
+      "government_policy": "教育政策制定科学依据",
+      "public_understanding": "高等教育竞争格局解读"
+    }
+  },
+  "timeline": {
+    "phase_1": {
+      "duration": "2周",
+      "activities": ["数据清洗", "质量控制", "变量构建"],
+      "deliverables": ["清洗后数据集", "数据质量报告"]
+    },
+    "phase_2": {
+      "duration": "1周",
+      "activities": ["描述性分析", "基础统计", "相关性验证"],
+      "deliverables": ["描述性统计报告", "相关性分析结果"]
+    },
+    "phase_3": {
+      "duration": "4周",
+      "activities": ["假设检验", "模型建立", "统计推断"],
+      "deliverables": ["假设检验结果", "统计模型", "推断报告"]
+    },
+    "phase_4": {
+      "duration": "2周",
+      "activities": ["稳健性检验", "敏感性分析", "交叉验证"],
+      "deliverables": ["稳健性报告", "验证结果总结"]
+    },
+    "phase_5": {
+      "duration": "1周",
+      "activities": ["结果整合", "报告撰写", "政策建议"],
+      "deliverables": ["完整研究报告", "政策建议书"]
+    }
+  },
+  "resources": {
+    "human_resources": {
+      "principal_investigator": 1,
+      "data_analysts": 2,
+      "statistical_consultants": 1,
+      "research_assistants": 2
+    },
+    "technical_resources": {
+      "software": ["R", "Python", "SPSS", "Mplus"],
+      "computing_power": "16GB RAM, 8-core CPU",
+      "storage": "100GB available space",
+      "cloud_services": "optional for large-scale computation"
+    },
+    "financial_budget": {
+      "personnel": "60%",
+      "software_licenses": "20%",
+      "computing_resources": "15%",
+      "dissemination": "5%"
+    }
+  }
+}

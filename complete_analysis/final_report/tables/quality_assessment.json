@@ -1,0 +1,881 @@
+{
+  "data_info": {
+    "file_path": "F:/项目/数分项目/2023软科排名分析/data_storage/data.csv",
+    "shape": [
+      588,
+      18
+    ],
+    "columns": [
+      "排名",
+      "学校名称",
+      "省市",
+      "学校类型",
+      "是否双一流",
+      "是否985",
+      "是否211",
+      "总分",
+      "办学层次",
+      "人才培养",
+      "办学资源",
+      "国际竞争",
+      "学科水平",
+      "师资力量",
+      "服务社会",
+      "科学研究",
+      "重大项目",
+      "高端人才"
+    ],
+    "analysis_date": "2025-10-02T15:41:00.032311"
+  },
+  "completeness_assessment": {
+    "overall_completeness": {
+      "排名": {
+        "missing_count": 0,
+        "missing_rate": 0.0,
+        "completeness_rate": 1.0,
+        "total_records": 588
+      },
+      "学校名称": {
+        "missing_count": 0,
+        "missing_rate": 0.0,
+        "completeness_rate": 1.0,
+        "total_records": 588
+      },
+      "省市": {
+        "missing_count": 0,
+        "missing_rate": 0.0,
+        "completeness_rate": 1.0,
+        "total_records": 588
+      },
+      "学校类型": {
+        "missing_count": 0,
+        "missing_rate": 0.0,
+        "completeness_rate": 1.0,
+        "total_records": 588
+      },
+      "是否双一流": {
+        "missing_count": 476,
+        "missing_rate": 0.8095,
+        "completeness_rate": 0.1905,
+        "total_records": 588
+      },
+      "是否985": {
+        "missing_count": 551,
+        "missing_rate": 0.9371,
+        "completeness_rate": 0.0629,
+        "total_records": 588
+      },
+      "是否211": {
+        "missing_count": 491,
+        "missing_rate": 0.835,
+        "completeness_rate": 0.165,
+        "total_records": 588
+      },
+      "总分": {
+        "missing_count": 0,
+        "missing_rate": 0.0,
+        "completeness_rate": 1.0,
+        "total_records": 588
+      },
+      "办学层次": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "人才培养": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "办学资源": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "国际竞争": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "学科水平": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "师资力量": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "服务社会": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "科学研究": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "重大项目": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      },
+      "高端人才": {
+        "missing_count": 488,
+        "missing_rate": 0.8299,
+        "completeness_rate": 0.1701,
+        "total_records": 588
+      }
+    },
+    "missing_patterns": {
+      "是否985": 551,
+      "是否211": 491,
+      "人才培养": 488,
+      "办学资源": 488,
+      "重大项目": 488,
+      "科学研究": 488,
+      "服务社会": 488,
+      "师资力量": 488,
+      "学科水平": 488,
+      "国际竞争": 488,
+      "高端人才": 488,
+      "办学层次": 488,
+      "是否双一流": 476,
+      "学校名称": 0,
+      "总分": 0,
+      "学校类型": 0,
+      "省市": 0,
+      "排名": 0
+    },
+    "severity_analysis": {
+      "high_missing_fields": [
+        "是否985",
+        "是否211",
+        "人才培养",
+        "办学资源",
+        "重大项目",
+        "科学研究",
+        "服务社会",
+        "师资力量",
+        "学科水平",
+        "国际竞争",
+        "高端人才",
+        "办学层次",
+        "是否双一流"
+      ],
+      "medium_missing_fields": [],
+      "low_missing_fields": [
+        "学校名称",
+        "总分",
+        "学校类型",
+        "省市",
+        "排名"
+      ]
+    }
+  },
+  "accuracy_assessment": {
+    "data_type_validation": {
+      "排名": {
+        "expected_type": "int",
+        "current_type": "int64",
+        "type_consistent": true
+      },
+      "学校名称": {
+        "expected_type": "object",
+        "current_type": "object",
+        "type_consistent": true
+      },
+      "省市": {
+        "expected_type": "object",
+        "current_type": "object",
+        "type_consistent": true
+      },
+      "学校类型": {
+        "expected_type": "object",
+        "current_type": "object",
+        "type_consistent": true
+      },
+      "是否双一流": {
+        "expected_type": "object",
+        "current_type": "object",
+        "type_consistent": true
+      },
+      "是否985": {
+        "expected_type": "object",
+        "current_type": "float64",
+        "type_consistent": false
+      },
+      "是否211": {
+        "expected_type": "object",
+        "current_type": "float64",
+        "type_consistent": false
+      },
+      "总分": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "办学层次": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "人才培养": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "办学资源": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "国际竞争": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "学科水平": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "师资力量": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "服务社会": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "科学研究": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "重大项目": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      },
+      "高端人才": {
+        "expected_type": "float",
+        "current_type": "float64",
+        "type_consistent": true
+      }
+    },
+    "range_validation": {
+      "排名": {
+        "min_value": 1.0,
+        "max_value": 590.0,
+        "mean_value": 294.63945578231295,
+        "valid_range": true
+      },
+      "总分": {
+        "min_value": 43.5,
+        "max_value": 1004.1,
+        "mean_value": 177.90510204081636,
+        "valid_range": true
+      }
+    },
+    "format_validation": {
+      "省市": {
+        "unique_values": [
+          "北京",
+          "浙江",
+          "上海",
+          "江苏",
+          "安徽",
+          "湖北",
+          "陕西",
+          "广东",
+          "四川",
+          "黑龙江",
+          "天津",
+          "山东",
+          "湖南",
+          "福建",
+          "吉林",
+          "辽宁",
+          "重庆",
+          "甘肃",
+          "河南",
+          "江西",
+          "云南",
+          "河北",
+          "广西",
+          "山西",
+          "贵州",
+          "内蒙古",
+          "海南",
+          "新疆",
+          "宁夏",
+          "青海",
+          "西藏"
+        ],
+        "unique_count": 31,
+        "most_common": {
+          "江苏": 39,
+          "山东": 33,
+          "河南": 31,
+          "河北": 30,
+          "北京": 27
+        }
+      },
+      "学校类型": {
+        "unique_values": [
+          "综合",
+          "理工",
+          "师范",
+          "农业",
+          "林业"
+        ],
+        "unique_count": 5,
+        "most_common": {
+          "理工": 217,
+          "综合": 173,
+          "师范": 158,
+          "农业": 34,
+          "林业": 6
+        }
+      },
+      "是否双一流": {
+        "unique_values": [
+          "双一流"
+        ],
+        "unique_count": 1,
+        "most_common": {
+          "双一流": 112
+        }
+      },
+      "是否985": {
+        "unique_values": [
+          "985.0"
+        ],
+        "unique_count": 1,
+        "most_common": {
+          "985.0": 37
+        }
+      },
+      "是否211": {
+        "unique_values": [
+          "211.0"
+        ],
+        "unique_count": 1,
+        "most_common": {
+          "211.0": 97
+        }
+      }
+    },
+    "logical_validation": {
+      "985_211_consistency": {
+        "consistent": true,
+        "error_count": 0
+      }
+    }
+  },
+  "consistency_assessment": {
+    "duplicate_records": {
+      "total_duplicates": 0,
+      "name_duplicates": 0,
+      "duplicate_rate": 0.0
+    },
+    "format_consistency": {
+      "school_names": {
+        "names_with_spaces": 588,
+        "total_names": 588
+      }
+    },
+    "relationship_consistency": {
+      "ranking_score_correlation": {
+        "correlation": -0.779,
+        "expected_negative": true,
+        "correlation_strength": "moderate"
+      }
+    }
+  },
+  "validity_assessment": {
+    "format_validity": {
+      "school_names": {
+        "invalid_length_count": 0,
+        "max_length": 14,
+        "min_length": 5,
+        "avg_length": 6.78
+      }
+    },
+    "constraint_validity": {
+      "排名": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 1.0,
+        "max_value": 590.0,
+        "q99_threshold": 584.13
+      },
+      "是否985": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 985.0,
+        "max_value": 985.0,
+        "q99_threshold": 985.0
+      },
+      "是否211": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 211.0,
+        "max_value": 211.0,
+        "q99_threshold": 211.0
+      },
+      "总分": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 43.5,
+        "max_value": 1004.1,
+        "q99_threshold": 617.3879999999997
+      },
+      "办学层次": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 23.0,
+        "max_value": 40.0,
+        "q99_threshold": 37.72300000000001
+      },
+      "人才培养": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 108.8,
+        "max_value": 328.6,
+        "q99_threshold": 309.88900000000007
+      },
+      "办学资源": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 2.9,
+        "max_value": 50.0,
+        "q99_threshold": 33.96200000000008
+      },
+      "国际竞争": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 6.1,
+        "max_value": 91.8,
+        "q99_threshold": 85.16700000000003
+      },
+      "学科水平": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 10.1,
+        "max_value": 77.1,
+        "q99_threshold": 74.32800000000002
+      },
+      "师资力量": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 35.9,
+        "max_value": 54.0,
+        "q99_threshold": 53.703
+      },
+      "服务社会": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 0.0,
+        "max_value": 46.9,
+        "q99_threshold": 30.862000000000084
+      },
+      "科学研究": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 14.7,
+        "max_value": 105.7,
+        "q99_threshold": 104.512
+      },
+      "重大项目": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 1.8,
+        "max_value": 124.0,
+        "q99_threshold": 109.05100000000009
+      },
+      "高端人才": {
+        "negative_count": 0,
+        "outlier_count": 0,
+        "min_value": 2.6,
+        "max_value": 91.2,
+        "q99_threshold": 88.82400000000001
+      }
+    },
+    "reference_validity": {
+      "provinces": {
+        "invalid_provinces": [],
+        "total_provinces": 31,
+        "valid_count": 31
+      }
+    }
+  },
+  "timeliness_assessment": {
+    "data_currency": {
+      "data_year": 2023,
+      "current_year": 2025,
+      "data_age_years": 2,
+      "is_current": true,
+      "freshness_score": 0.6
+    },
+    "temporal_consistency": {}
+  },
+  "outlier_detection": {
+    "排名": {
+      "iqr_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "lower_bound": -291.38,
+        "upper_bound": 879.62,
+        "outlier_values": []
+      },
+      "zscore_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "outlier_values": []
+      }
+    },
+    "是否985": {
+      "iqr_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "lower_bound": 985.0,
+        "upper_bound": 985.0,
+        "outlier_values": []
+      },
+      "zscore_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "outlier_values": []
+      }
+    },
+    "是否211": {
+      "iqr_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "lower_bound": 211.0,
+        "upper_bound": 211.0,
+        "outlier_values": []
+      },
+      "zscore_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "outlier_values": []
+      }
+    },
+    "总分": {
+      "iqr_outliers": {
+        "count": 46,
+        "percentage": 7.82,
+        "lower_bound": -29.17,
+        "upper_bound": 334.42,
+        "outlier_values": [
+          1004.1,
+          910.5,
+          822.9,
+          778.6,
+          712.4,
+          676.2,
+          608.6,
+          606.2,
+          599.1,
+          572.6
+        ]
+      },
+      "zscore_outliers": {
+        "count": 14,
+        "percentage": 2.38,
+        "outlier_values": [
+          1004.1,
+          910.5,
+          822.9,
+          778.6,
+          712.4,
+          676.2,
+          608.6,
+          606.2,
+          599.1,
+          572.6
+        ]
+      }
+    },
+    "办学层次": {
+      "iqr_outliers": {
+        "count": 1,
+        "percentage": 1.0,
+        "lower_bound": 22.5,
+        "upper_bound": 37.9,
+        "outlier_values": [
+          40.0
+        ]
+      },
+      "zscore_outliers": {
+        "count": 1,
+        "percentage": 1.0,
+        "outlier_values": [
+          40.0
+        ]
+      }
+    },
+    "人才培养": {
+      "iqr_outliers": {
+        "count": 2,
+        "percentage": 2.0,
+        "lower_bound": 47.14,
+        "upper_bound": 287.84,
+        "outlier_values": [
+          328.6,
+          309.7
+        ]
+      },
+      "zscore_outliers": {
+        "count": 1,
+        "percentage": 1.0,
+        "outlier_values": [
+          328.6
+        ]
+      }
+    },
+    "办学资源": {
+      "iqr_outliers": {
+        "count": 8,
+        "percentage": 8.0,
+        "lower_bound": -3.05,
+        "upper_bound": 20.55,
+        "outlier_values": [
+          50.0,
+          33.8,
+          28.8,
+          29.6,
+          20.8,
+          24.4,
+          24.9,
+          22.2
+        ]
+      },
+      "zscore_outliers": {
+        "count": 2,
+        "percentage": 2.0,
+        "outlier_values": [
+          50.0,
+          33.8
+        ]
+      }
+    },
+    "国际竞争": {
+      "iqr_outliers": {
+        "count": 6,
+        "percentage": 6.0,
+        "lower_bound": -10.33,
+        "upper_bound": 48.08,
+        "outlier_values": [
+          91.8,
+          85.1,
+          63.1,
+          49.5,
+          55.7,
+          54.5
+        ]
+      },
+      "zscore_outliers": {
+        "count": 2,
+        "percentage": 2.0,
+        "outlier_values": [
+          91.8,
+          85.1
+        ]
+      }
+    },
+    "学科水平": {
+      "iqr_outliers": {
+        "count": 6,
+        "percentage": 6.0,
+        "lower_bound": -6.79,
+        "upper_bound": 52.51,
+        "outlier_values": [
+          77.1,
+          74.3,
+          67.2,
+          60.4,
+          61.9,
+          56.6
+        ]
+      },
+      "zscore_outliers": {
+        "count": 2,
+        "percentage": 2.0,
+        "outlier_values": [
+          77.1,
+          74.3
+        ]
+      }
+    },
+    "师资力量": {
+      "iqr_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "lower_bound": 27.28,
+        "upper_bound": 60.08,
+        "outlier_values": []
+      },
+      "zscore_outliers": {
+        "count": 0,
+        "percentage": 0.0,
+        "outlier_values": []
+      }
+    },
+    "服务社会": {
+      "iqr_outliers": {
+        "count": 3,
+        "percentage": 3.0,
+        "lower_bound": -11.25,
+        "upper_bound": 28.55,
+        "outlier_values": [
+          46.9,
+          30.7,
+          28.8
+        ]
+      },
+      "zscore_outliers": {
+        "count": 1,
+        "percentage": 1.0,
+        "outlier_values": [
+          46.9
+        ]
+      }
+    },
+    "科学研究": {
+      "iqr_outliers": {
+        "count": 5,
+        "percentage": 5.0,
+        "lower_bound": -16.63,
+        "upper_bound": 84.78,
+        "outlier_values": [
+          105.7,
+          101.2,
+          100.0,
+          104.5,
+          90.2
+        ]
+      },
+      "zscore_outliers": {
+        "count": 2,
+        "percentage": 2.0,
+        "outlier_values": [
+          105.7,
+          104.5
+        ]
+      }
+    },
+    "重大项目": {
+      "iqr_outliers": {
+        "count": 7,
+        "percentage": 7.0,
+        "lower_bound": -19.88,
+        "upper_bound": 52.53,
+        "outlier_values": [
+          124.0,
+          108.9,
+          88.5,
+          90.7,
+          61.8,
+          67.1,
+          58.3
+        ]
+      },
+      "zscore_outliers": {
+        "count": 4,
+        "percentage": 4.0,
+        "outlier_values": [
+          124.0,
+          108.9,
+          88.5,
+          90.7
+        ]
+      }
+    },
+    "高端人才": {
+      "iqr_outliers": {
+        "count": 8,
+        "percentage": 8.0,
+        "lower_bound": -15.91,
+        "upper_bound": 43.79,
+        "outlier_values": [
+          88.8,
+          91.2,
+          69.6,
+          66.3,
+          65.8,
+          60.3,
+          52.2,
+          47.8
+        ]
+      },
+      "zscore_outliers": {
+        "count": 2,
+        "percentage": 2.0,
+        "outlier_values": [
+          88.8,
+          91.2
+        ]
+      }
+    }
+  },
+  "overall_assessment": {
+    "dimension_scores": {
+      "completeness": 9.89,
+      "accuracy": 25.0,
+      "consistency": 25.0,
+      "validity": 25.0,
+      "timeliness": 60.0
+    },
+    "weights": {
+      "completeness": 0.25,
+      "accuracy": 0.25,
+      "consistency": 0.25,
+      "validity": 0.2,
+      "timeliness": 0.05
+    },
+    "overall_score": 22.97,
+    "grade": "差",
+    "total_issues": 22
+  },
+  "quality_issues": [
+    "字段 '是否双一流' 缺失率过高：80.95%",
+    "字段 '是否985' 缺失率过高：93.71%",
+    "字段 '是否211' 缺失率过高：83.50%",
+    "字段 '办学层次' 缺失率过高：82.99%",
+    "字段 '人才培养' 缺失率过高：82.99%",
+    "字段 '办学资源' 缺失率过高：82.99%",
+    "字段 '国际竞争' 缺失率过高：82.99%",
+    "字段 '学科水平' 缺失率过高：82.99%",
+    "字段 '师资力量' 缺失率过高：82.99%",
+    "字段 '服务社会' 缺失率过高：82.99%",
+    "字段 '科学研究' 缺失率过高：82.99%",
+    "字段 '重大项目' 缺失率过高：82.99%",
+    "字段 '高端人才' 缺失率过高：82.99%",
+    "字段 '是否985' 包含无效分类值：[985.0]",
+    "字段 '是否211' 包含无效分类值：[211.0]",
+    "发现 588 个学校名称包含前后空格",
+    "字段 '总分' 异常值过多：46个 (7.8%)",
+    "字段 '办学资源' 异常值过多：8个 (8.0%)",
+    "字段 '国际竞争' 异常值过多：6个 (6.0%)",
+    "字段 '学科水平' 异常值过多：6个 (6.0%)",
+    "字段 '重大项目' 异常值过多：7个 (7.0%)",
+    "字段 '高端人才' 异常值过多：8个 (8.0%)"
+  ]
+}
